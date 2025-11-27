@@ -1,0 +1,25 @@
+== Changelog ==
+
+
+= 1.0.3 - 2024-05-20 =
+* Bug Fix: Fixed deprecations for php 8.2.
+
+
+= 1.0.2 - 2024-05-08 =
+* Tweak: Added `Icon Animation Type` control for `Lazyload Widget`.
+* Tweak: Added functionality for license-data updating.
+* Tweak: Added client data functionality to installer.
+* Tweak: Added client data functionality to theme activation.
+
+
+= 1.0.1 - 2024-04-05 =
+* Tweak: Regenerate theme styles on theme update.
+* Tweak: Added notice for Body Background.
+* Bug Fix: Fixed import for query in products slider widget.
+* Bug Fix: Fixed kit styles.
+* Bug Fix: Added parsing ids in dynamic tags on import.
+* Bug Fix: Changed templates import.
+
+
+= 1.0.0 - 2024-03-07 =
+* Release
